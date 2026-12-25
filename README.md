@@ -59,12 +59,12 @@ At each time step $t$, given the gradient $g_t = \nabla_\theta J(\theta_t)$ of t
 ## 🧠 ANN Architecture (Example Setup)
 *Update this section with your specific layer sizes and dataset details.*
 
-- **Input Layer:** Matches the number of features in the medical dataset.
-- **Hidden Layers:** Dense (fully connected) layers with `ReLU` activation (and optional `Dropout` to prevent overfitting).
-- **Output Layer:**
+- **Input Layer:** (X.shape[1], 32).
+- **Hidden Layers:** (32, 32).
+- **Output Layer:** (31, 1).
   - `Sigmoid` activation (1 neuron) for binary classification (e.g., Disease vs. No Disease).
-  - `Softmax` activation ($N$ neurons) for multi-class classification.
-- **Loss Function:** Binary Cross-Entropy (or Categorical Cross-Entropy).
+  
+- **Loss Function:** Binary Cross-Entropy 
 - **Optimizer:** `Adam`
 
 ---
