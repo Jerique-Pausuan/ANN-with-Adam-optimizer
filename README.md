@@ -91,4 +91,20 @@ pip install numpy pandas scikit-learn tensorflow matplotlib
 ---
 
 ## 📊 Results & Evaluation
-*You can add your training/validation loss curves, accuracy, precision, recall, F1-score, or a comparison between Adam, SGD, and RMSProp here.*
+- Recall Score & Classification Report
+<img width="1375" height="623" alt="Screenshot (260)" src="https://github.com/user-attachments/assets/48e68798-8668-4f2d-bd62-1b235b1ba5b2" />
+-  Accuracy Score
+<img width="1424" height="446" alt="Screenshot (259)" src="https://github.com/user-attachments/assets/9612956a-84bb-47e7-a6f4-464517f4b445" />
+-  With Adam vs SGD
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/69ce52c9-d4d5-4bd6-b687-2ae432b5345e" width="48%" alt="Training Loss Graph" />
+  <img src="https://github.com/user-attachments/assets/560d38e6-ce44-4e21-a0e8-8bd5ef9cabbe" width="48%" alt="Validation Accuracy Graph" /> 
+</p>
+
+
+
+
+
+
+
+
